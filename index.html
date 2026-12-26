@@ -1,202 +1,1306 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>For Saifa ♡</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saifa Samia &amp; Md. Abdullah — Wedding Invitation | Fi Dunya Wal Akhirah</title>
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
   <style>
+    :root {
+      --bg-deep: #041c17;
+      --bg-mid: #072e26;
+      --bg-accent: #0d4538;
+      --gold-1: #f7e4b2;
+      --gold-2: #d8af57;
+      --gold-3: #a67c2e;
+      --glass-bg: rgba(11, 46, 38, 0.42);
+      --glass-bg-strong: rgba(8, 36, 30, 0.62);
+      --glass-border: rgba(243, 217, 155, 0.24);
+      --glass-highlight: rgba(255, 245, 214, 0.14);
+      --text-main: #f8f5ec;
+      --text-muted: rgba(241, 234, 216, 0.76);
+      --orb-1: rgba(216, 175, 87, 0.24);
+      --orb-2: rgba(16, 185, 129, 0.22);
+      --orb-3: rgba(245, 158, 11, 0.16);
+    }
+
+    body[data-theme="sapphire"] {
+      --bg-deep: #071126;
+      --bg-mid: #0c1d3d;
+      --bg-accent: #142f5e;
+      --glass-bg: rgba(15, 31, 66, 0.44);
+      --glass-bg-strong: rgba(10, 22, 49, 0.66);
+      --glass-border: rgba(235, 211, 152, 0.25);
+      --orb-1: rgba(216, 175, 87, 0.22);
+      --orb-2: rgba(56, 189, 248, 0.20);
+      --orb-3: rgba(129, 140, 248, 0.18);
+    }
+
+    body[data-theme="pearl"] {
+      --bg-deep: #f4efe6;
+      --bg-mid: #ebe3d5;
+      --bg-accent: #dfd3bf;
+      --gold-1: #8b651f;
+      --gold-2: #a87b28;
+      --gold-3: #6c4c14;
+      --glass-bg: rgba(255, 252, 246, 0.58);
+      --glass-bg-strong: rgba(255, 251, 244, 0.78);
+      --glass-border: rgba(166, 124, 46, 0.28);
+      --glass-highlight: rgba(255, 255, 255, 0.72);
+      --text-main: #1d2b25;
+      --text-muted: rgba(29, 43, 37, 0.74);
+      --orb-1: rgba(212, 168, 83, 0.26);
+      --orb-2: rgba(16, 120, 92, 0.14);
+      --orb-3: rgba(217, 119, 6, 0.12);
+    }
+
     * {
-      margin: 0;
-      padding: 0;
       box-sizing: border-box;
     }
-    
+
     body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 18% 12%, var(--bg-accent) 0%, var(--bg-mid) 42%, var(--bg-deep) 100%);
+      color: var(--text-main);
       min-height: 100vh;
-      background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%);
-      font-family: 'Poppins', sans-serif;
-      color: #333;
       overflow-x: hidden;
+      transition: background 0.6s ease, color 0.4s ease;
     }
-    
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 20px;
-      text-align: center;
-    }
-    
-    h1 {
-      font-family: 'Dancing Script', cursive;
-      font-size: 5.5rem;
-      color: #fff;
-      text-shadow: 0 4px 15px rgba(255, 105, 180, 0.7);
-      margin: 60px 0 20px;
-      animation: float 7s ease-in-out infinite;
-    }
-    
-    h2 {
-      font-size: 2.6rem;
-      color: #fff;
-      margin-bottom: 30px;
+
+    .font-script {
+      font-family: 'Allura', 'Cormorant Garamond', Georgia, cursive;
       font-weight: 400;
+      letter-spacing: 0.015em;
+      filter: drop-shadow(0 4px 18px rgba(216, 175, 87, 0.28));
     }
-    
-    .heart {
-      position: relative;
-      width: 120px;
-      height: 110px;
-      margin: 40px auto;
-      background: #ff4757;
-      transform: rotate(-45deg);
-      animation: beat 1.2s infinite;
-      box-shadow: 0 10px 30px rgba(255, 71, 87, 0.5);
+
+    .font-serif-luxury {
+      font-family: 'Cormorant Garamond', Georgia, serif;
     }
-    
-    .heart::before,
-    .heart::after {
-      content: "";
-      position: absolute;
-      width: 120px;
-      height: 110px;
-      background: #ff4757;
-      border-radius: 50%;
+
+    .font-arabic {
+      font-family: 'Amiri', 'Traditional Arabic', Georgia, serif;
     }
-    
-    .heart::before {
-      top: -60px;
-      left: 0;
+
+    /* Gold shimmer text */
+    .gold-gradient-text {
+      background: linear-gradient(120deg, var(--gold-3) 0%, var(--gold-1) 35%, var(--gold-2) 55%, var(--gold-1) 80%, var(--gold-3) 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shimmerText 7s linear infinite;
     }
-    
-    .heart::after {
-      left: 60px;
-      top: 0;
+
+    @keyframes shimmerText {
+      0% { background-position: 0% center; }
+      100% { background-position: 220% center; }
     }
-    
-    .message {
-      font-size: 1.4rem;
-      line-height: 1.8;
-      color: #fff;
-      max-width: 700px;
-      margin: 0 auto 50px;
-      background: rgba(255, 255, 255, 0.18);
-      backdrop-filter: blur(10px);
-      padding: 35px;
-      border-radius: 20px;
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      box-shadow: 0 8px 32px rgba(0,0,0,0.15);
-    }
-    
-    .highlight {
-      color: #fff;
-      font-weight: bold;
-      font-size: 1.6rem;
-    }
-    
-    footer {
-      margin-top: 80px;
-      font-size: 1.1rem;
-      color: rgba(255,255,255,0.9);
-    }
-    
-    /* Animations */
-    @keyframes beat {
-      0%, 100% { transform: rotate(-45deg) scale(1); }
-      50%      { transform: rotate(-45deg) scale(1.15); }
-    }
-    
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50%      { transform: translateY(-20px); }
-    }
-    
-    /* Floating hearts background */
-    .hearts {
+
+    /* Ambient floating orbs */
+    .ambient-orb {
       position: fixed;
-      top: 0; left: 0; right: 0; bottom: 0;
+      border-radius: 9999px;
+      filter: blur(80px);
       pointer-events: none;
-      z-index: -1;
-      overflow: hidden;
+      z-index: 0;
+      opacity: 0.85;
+      will-change: transform;
     }
-    
-    .heart-float {
-      position: absolute;
-      font-size: 1.8rem;
-      animation: rise linear infinite;
+
+    .orb-1 {
+      width: 440px;
+      height: 440px;
+      top: -110px;
+      left: -100px;
+      background: var(--orb-1);
+      animation: floatOrb 16s ease-in-out infinite;
+    }
+
+    .orb-2 {
+      width: 500px;
+      height: 500px;
+      top: 32%;
+      right: -140px;
+      background: var(--orb-2);
+      animation: floatOrb 20s ease-in-out infinite reverse;
+    }
+
+    .orb-3 {
+      width: 420px;
+      height: 420px;
+      bottom: -120px;
+      left: 22%;
+      background: var(--orb-3);
+      animation: floatOrb 18s ease-in-out infinite 2s;
+    }
+
+    @keyframes floatOrb {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      33% { transform: translate3d(28px, -24px, 0) scale(1.06); }
+      66% { transform: translate3d(-22px, 20px, 0) scale(0.95); }
+    }
+
+    /* Layered Islamic geometric background pattern */
+    .islamic-pattern-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.11;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23e5c16c' stroke-width='0.9'%3E%3Cpolygon points='48,6 60,36 90,48 60,60 48,90 36,60 6,48 36,36'/%3E%3Cpolygon points='48,18 57,39 78,48 57,57 48,78 39,57 18,48 39,39'/%3E%3Crect x='22' y='22' width='52' height='52' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='10'/%3E%3Ccircle cx='0' cy='0' r='12'/%3E%3Ccircle cx='96' cy='0' r='12'/%3E%3Ccircle cx='0' cy='96' r='12'/%3E%3Ccircle cx='96' cy='96' r='12'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 96px 96px;
+      animation: driftPattern 55s linear infinite;
+    }
+
+    body[data-theme="pearl"] .islamic-pattern-layer {
+      opacity: 0.14;
+    }
+
+    @keyframes driftPattern {
+      0% { background-position: 0 0; }
+      100% { background-position: 96px 96px; }
+    }
+
+    /* Glassmorphism panels */
+    .glass-panel {
+      background: var(--glass-bg);
+      backdrop-filter: blur(22px) saturate(145%);
+      -webkit-backdrop-filter: blur(22px) saturate(145%);
+      border: 1px solid var(--glass-border);
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.26),
+        inset 0 1px 0 var(--glass-highlight),
+        inset 0 -1px 0 rgba(216, 175, 87, 0.08);
+    }
+
+    .glass-panel-strong {
+      background: var(--glass-bg-strong);
+      backdrop-filter: blur(26px) saturate(160%);
+      -webkit-backdrop-filter: blur(26px) saturate(160%);
+      border: 1px solid var(--glass-border);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.32),
+        inset 0 1px 0 var(--glass-highlight);
+    }
+
+    .glass-pill {
+      background: rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--glass-border);
+    }
+
+    body[data-theme="pearl"] .glass-pill {
+      background: rgba(255, 255, 255, 0.65);
+    }
+
+    /* Rotating Islamic star ornaments */
+    .spin-slow {
+      animation: spinSlow 46s linear infinite;
+    }
+
+    .spin-slow-reverse {
+      animation: spinSlow 60s linear infinite reverse;
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Lantern gentle sway */
+    .sway {
+      transform-origin: top center;
+      animation: swayAnim 5.5s ease-in-out infinite;
+    }
+
+    .sway-delayed {
+      transform-origin: top center;
+      animation: swayAnim 6.5s ease-in-out infinite 1.2s;
+    }
+
+    @keyframes swayAnim {
+      0%, 100% { transform: rotate(-2.5deg); }
+      50% { transform: rotate(2.5deg); }
+    }
+
+    /* Scroll reveal animation (always visible for embedded hosts like Google Sites) */
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Glowing arch outline */
+    .arch-glow {
+      filter: drop-shadow(0 0 14px rgba(216, 175, 87, 0.25));
+    }
+
+    /* Input styling */
+    .glass-input {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--glass-border);
+      color: var(--text-main);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    body[data-theme="pearl"] .glass-input {
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .glass-input:focus {
+      outline: none;
+      border-color: var(--gold-2);
+      box-shadow: 0 0 0 3px rgba(216, 175, 87, 0.2);
+    }
+
+    .glass-input::placeholder {
+      color: var(--text-muted);
       opacity: 0.7;
     }
-    
-    @keyframes rise {
-      0%   { transform: translateY(100vh) rotate(0deg); }
-      100% { transform: translateY(-150px) rotate(360deg); }
+
+    /* Gold button */
+    .btn-gold {
+      background: linear-gradient(135deg, #e7c87d 0%, #c89a3d 55%, #a87b26 100%);
+      color: #0b1f1a;
+      box-shadow: 0 8px 24px rgba(200, 154, 61, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(200, 154, 61, 0.45);
+      filter: brightness(1.05);
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--glass-border);
+      color: var(--text-main);
+      backdrop-filter: blur(12px);
+      transition: transform 0.22s ease, background 0.22s ease, border-color 0.22s ease;
+    }
+
+    body[data-theme="pearl"] .btn-glass {
+      background: rgba(255, 255, 255, 0.65);
+    }
+
+    .btn-glass:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold-2);
+      background: rgba(216, 175, 87, 0.14);
+    }
+
+    /* Active tab pill */
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(231, 200, 125, 0.26), rgba(168, 123, 38, 0.22));
+      border-color: var(--gold-2);
+      color: var(--gold-1);
+    }
+
+    body[data-theme="pearl"] .tab-btn.active {
+      background: linear-gradient(135deg, rgba(168, 123, 40, 0.18), rgba(168, 123, 40, 0.1));
+      color: #6c4c14;
+    }
+
+    /* Reduced animations mode */
+    body.no-motion *,
+    body.no-motion *::before,
+    body.no-motion *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
     }
   </style>
 </head>
-<body>
+<body data-theme="emerald" class="antialiased selection:bg-amber-400/30 selection:text-amber-100">
+  <!-- Layered Ambient Backgrounds -->
+  <div class="ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ambient-orb orb-2" aria-hidden="true"></div>
+  <div class="ambient-orb orb-3" aria-hidden="true"></div>
+  <div class="islamic-pattern-layer" aria-hidden="true"></div>
+  <canvas id="particlesCanvas" class="fixed inset-0 z-0 pointer-events-none" aria-hidden="true"></canvas>
 
-  <div class="hearts" id="hearts"></div>
+  <!-- Floating Glass Navbar -->
+  <header class="fixed top-3 left-0 right-0 z-40 px-3 sm:px-6">
+    <nav class="max-w-5xl mx-auto glass-panel-strong rounded-full px-4 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+      <a href="#invitation" class="flex items-center gap-2 shrink-0">
+        <span class="w-8 h-8 rounded-full flex items-center justify-center border border-amber-300/40 bg-amber-400/10">
+          <svg class="w-4 h-4 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" />
+          </svg>
+        </span>
+        <span class="font-serif-luxury text-base sm:text-lg font-semibold tracking-wide gold-gradient-text">S &amp; A</span>
+      </a>
 
-  <div class="container">
-    <h1>Dear Saifa</h1>
-    
-    <div class="heart"></div>
-    
-    <h2>Just wanted to say...</h2>
-    
-    <div class="message">
-      <p>Every time I think about you, my day gets 100× better.<br>
-      Your smile is literally my favorite notification,<br>
-      and your voice is the best sound I've ever heard.</p>
-      
-      <p class="highlight">Saifa, you're not just special —<br>
-      you're my favorite person in the entire world. ♡</p>
-      
-      <p>I made this tiny website just for you…<br>
-      because sometimes words in messages aren't enough<br>
-      to tell you how much you mean to me.</p>
-      
-      <p style="margin-top: 35px; font-size: 1.7rem;">
-        Thank you for being you.<br>
-        And thank you for letting me love you. 🌸
-      </p>
+      <div class="hidden md:flex items-center gap-1 text-sm">
+        <a href="#invitation" class="px-3 py-1.5 rounded-full hover:bg-amber-300/10 transition-colors">Invitation</a>
+        <a href="#countdown" class="px-3 py-1.5 rounded-full hover:bg-amber-300/10 transition-colors">Countdown</a>
+        <a href="#fi-dunya" class="px-3 py-1.5 rounded-full hover:bg-amber-300/10 transition-colors">Fi Dunya Wal Akhirah</a>
+        <a href="#venue" class="px-3 py-1.5 rounded-full hover:bg-amber-300/10 transition-colors">Venue</a>
+        <a href="#rsvp" class="px-3 py-1.5 rounded-full hover:bg-amber-300/10 transition-colors">RSVP &amp; Du'as</a>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <button id="themeToggleBtn" type="button" title="Switch Glass Theme" class="btn-glass rounded-full px-3 py-1.5 text-xs font-medium flex items-center gap-1.5">
+          <i data-lucide="palette" class="w-3.5 h-3.5 text-amber-300"></i>
+          <span id="themeLabel" class="hidden sm:inline">Emerald</span>
+        </button>
+        <button id="motionToggleBtn" type="button" title="Toggle Ambient Animation" class="btn-glass rounded-full p-2 text-xs" aria-label="Toggle Ambient Animation">
+          <i id="motionIcon" data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-300"></i>
+        </button>
+        <button id="mobileMenuBtn" type="button" class="md:hidden btn-glass rounded-full p-2" aria-label="Open Navigation Menu">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden max-w-5xl mx-auto mt-2 glass-panel-strong rounded-2xl p-3 flex flex-col gap-1 text-sm">
+      <a href="#invitation" class="mobile-nav-link px-3 py-2 rounded-xl hover:bg-amber-300/10">Invitation</a>
+      <a href="#countdown" class="mobile-nav-link px-3 py-2 rounded-xl hover:bg-amber-300/10">Countdown</a>
+      <a href="#fi-dunya" class="mobile-nav-link px-3 py-2 rounded-xl hover:bg-amber-300/10">Fi Dunya Wal Akhirah</a>
+      <a href="#venue" class="mobile-nav-link px-3 py-2 rounded-xl hover:bg-amber-300/10">Venue</a>
+      <a href="#rsvp" class="mobile-nav-link px-3 py-2 rounded-xl hover:bg-amber-300/10">RSVP &amp; Du'as</a>
     </div>
-    
-    <footer>আমি তোকে অনেক ভালোবাসি</footer>
+  </header>
+
+  <main class="relative z-10 pt-24 pb-20 px-4 sm:px-6">
+    <!-- HERO: LAYERED ISLAMIC GLASS INVITATION -->
+    <section id="invitation" class="max-w-4xl mx-auto pt-4 sm:pt-8 pb-12">
+      <div class="relative">
+        <!-- Decorative Rotating Islamic Mandala Layers Behind Card -->
+        <svg class="hidden sm:block absolute -top-14 -left-14 w-44 h-44 opacity-25 pointer-events-none spin-slow" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+          <g stroke="#e5c16c" stroke-width="1">
+            <rect x="40" y="40" width="120" height="120" />
+            <rect x="40" y="40" width="120" height="120" transform="rotate(45 100 100)" />
+            <circle cx="100" cy="100" r="88" stroke-dasharray="4 6" />
+            <circle cx="100" cy="100" r="56" />
+            <polygon points="100,14 116,84 186,100 116,116 100,186 84,116 14,100 84,84" />
+          </g>
+        </svg>
+
+        <svg class="hidden sm:block absolute -bottom-14 -right-14 w-48 h-48 opacity-25 pointer-events-none spin-slow-reverse" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+          <g stroke="#e5c16c" stroke-width="1">
+            <rect x="42" y="42" width="116" height="116" />
+            <rect x="42" y="42" width="116" height="116" transform="rotate(45 100 100)" />
+            <circle cx="100" cy="100" r="90" stroke-dasharray="3 5" />
+            <polygon points="100,16 118,82 184,100 118,118 100,184 82,118 16,100 82,82" />
+          </g>
+        </svg>
+
+        <!-- Hanging Islamic Lanterns -->
+        <div class="hidden md:block absolute -top-3 left-24 z-20 pointer-events-none sway" aria-hidden="true">
+          <svg width="36" height="92" viewBox="0 0 36 92" fill="none">
+            <line x1="18" y1="0" x2="18" y2="28" stroke="#e5c16c" stroke-width="1.2" opacity="0.7" />
+            <path d="M18 28 C12 34 8 40 8 48 L10 68 C10 73 14 78 18 82 C22 78 26 73 26 68 L28 48 C28 40 24 34 18 28Z" fill="rgba(247,228,178,0.16)" stroke="#e5c16c" stroke-width="1.3" />
+            <circle cx="18" cy="54" r="4" fill="#f7e4b2" opacity="0.85" />
+            <line x1="18" y1="82" x2="18" y2="90" stroke="#e5c16c" stroke-width="1.2" />
+          </svg>
+        </div>
+        <div class="hidden md:block absolute -top-3 right-24 z-20 pointer-events-none sway-delayed" aria-hidden="true">
+          <svg width="36" height="92" viewBox="0 0 36 92" fill="none">
+            <line x1="18" y1="0" x2="18" y2="28" stroke="#e5c16c" stroke-width="1.2" opacity="0.7" />
+            <path d="M18 28 C12 34 8 40 8 48 L10 68 C10 73 14 78 18 82 C22 78 26 73 26 68 L28 48 C28 40 24 34 18 28Z" fill="rgba(247,228,178,0.16)" stroke="#e5c16c" stroke-width="1.3" />
+            <circle cx="18" cy="54" r="4" fill="#f7e4b2" opacity="0.85" />
+            <line x1="18" y1="82" x2="18" y2="90" stroke="#e5c16c" stroke-width="1.2" />
+          </svg>
+        </div>
+
+        <!-- Outer Frosted Glass Frame -->
+        <div id="heroCard" class="glass-panel rounded-[2rem] p-3 sm:p-5 relative overflow-hidden transition-transform duration-300">
+          <!-- Inner Layered Islamic Arch Border -->
+          <div class="relative rounded-[1.5rem] border border-amber-300/30 p-5 sm:p-10 md:p-12 overflow-hidden">
+            <!-- Corner Arabesque Filigree Ornaments -->
+            <svg class="absolute top-3 left-3 w-12 h-12 sm:w-16 sm:h-16 opacity-60 pointer-events-none" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M4 60 V20 C4 10 10 4 20 4 H60" stroke="#e5c16c" stroke-width="1.5" />
+              <path d="M10 44 V22 C10 14 14 10 22 10 H44" stroke="#e5c16c" stroke-width="1" opacity="0.7" />
+              <polygon points="18,18 21,24 27,27 21,30 18,36 15,30 9,27 15,24" fill="#e5c16c" opacity="0.45" />
+            </svg>
+            <svg class="absolute top-3 right-3 w-12 h-12 sm:w-16 sm:h-16 opacity-60 pointer-events-none scale-x-[-1]" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M4 60 V20 C4 10 10 4 20 4 H60" stroke="#e5c16c" stroke-width="1.5" />
+              <path d="M10 44 V22 C10 14 14 10 22 10 H44" stroke="#e5c16c" stroke-width="1" opacity="0.7" />
+              <polygon points="18,18 21,24 27,27 21,30 18,36 15,30 9,27 15,24" fill="#e5c16c" opacity="0.45" />
+            </svg>
+            <svg class="absolute bottom-3 left-3 w-12 h-12 sm:w-16 sm:h-16 opacity-60 pointer-events-none scale-y-[-1]" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M4 60 V20 C4 10 10 4 20 4 H60" stroke="#e5c16c" stroke-width="1.5" />
+              <path d="M10 44 V22 C10 14 14 10 22 10 H44" stroke="#e5c16c" stroke-width="1" opacity="0.7" />
+              <polygon points="18,18 21,24 27,27 21,30 18,36 15,30 9,27 15,24" fill="#e5c16c" opacity="0.45" />
+            </svg>
+            <svg class="absolute bottom-3 right-3 w-12 h-12 sm:w-16 sm:h-16 opacity-60 pointer-events-none scale-[-1]" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M4 60 V20 C4 10 10 4 20 4 H60" stroke="#e5c16c" stroke-width="1.5" />
+              <path d="M10 44 V22 C10 14 14 10 22 10 H44" stroke="#e5c16c" stroke-width="1" opacity="0.7" />
+              <polygon points="18,18 21,24 27,27 21,30 18,36 15,30 9,27 15,24" fill="#e5c16c" opacity="0.45" />
+            </svg>
+
+            <!-- Subtle Scalloped Islamic Arch Watermark -->
+            <svg class="absolute inset-x-0 top-2 mx-auto w-[92%] max-w-xl opacity-35 pointer-events-none arch-glow" viewBox="0 0 600 130" fill="none" aria-hidden="true">
+              <path d="M20 125 C50 125 65 95 95 90 C130 84 150 58 190 52 C235 45 268 28 300 6 C332 28 365 45 410 52 C450 58 470 84 505 90 C535 95 550 125 580 125" stroke="url(#archGold)" stroke-width="1.8" />
+              <path d="M50 125 C75 125 90 100 116 96 C148 91 168 68 204 62 C242 56 272 40 300 20 C328 40 358 56 396 62 C432 68 452 91 484 96 C510 100 525 125 550 125" stroke="url(#archGold)" stroke-width="0.9" stroke-dasharray="4 4" />
+              <defs>
+                <linearGradient id="archGold" x1="20" y1="65" x2="580" y2="65" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#a67c2e" stop-opacity="0.2" />
+                  <stop offset="0.5" stop-color="#f7e4b2" />
+                  <stop offset="1" stop-color="#a67c2e" stop-opacity="0.2" />
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <!-- Center Content -->
+            <div class="relative z-10 text-center max-w-2xl mx-auto pt-4 sm:pt-6">
+              <!-- Bismillah -->
+              <p class="font-arabic text-2xl sm:text-3xl md:text-4xl gold-gradient-text leading-relaxed mb-1" dir="rtl" lang="ar">
+                بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+              </p>
+              <p class="text-[11px] sm:text-xs uppercase tracking-[0.28em] opacity-75 mb-6">
+                In the Name of Allah, the Most Gracious, the Most Merciful
+              </p>
+
+              <!-- Featured Fi Dunya Wal Akhirah Glass Ribbon -->
+              <div class="inline-flex flex-col items-center glass-pill rounded-2xl px-6 sm:px-8 py-3 mb-7">
+                <span class="text-[10px] sm:text-xs uppercase tracking-[0.3em] opacity-80">United in Faith &amp; Love</span>
+                <span class="font-serif-luxury italic text-2xl sm:text-3xl md:text-4xl font-semibold gold-gradient-text mt-0.5">
+                  Fi Dunya Wal Akhirah
+                </span>
+                <span class="text-xs opacity-75 mt-0.5">In this world and the Hereafter</span>
+              </div>
+
+              <p class="text-xs sm:text-sm uppercase tracking-[0.26em] opacity-80 mb-3">
+                Cordially Invites You to the Wedding Celebration of
+              </p>
+
+              <!-- Bride & Groom Names -->
+              <div class="my-5 sm:my-7">
+                <h1 class="font-script text-6xl sm:text-8xl md:text-[6rem] leading-[1.2] px-6 py-1 gold-gradient-text">
+                  Saifa Samia
+                </h1>
+                <div class="flex items-center justify-center gap-4 my-1.5 sm:my-2">
+                  <span class="h-px w-16 sm:w-28 bg-gradient-to-r from-transparent to-amber-300/60"></span>
+                  <span class="font-script text-3xl sm:text-4xl text-amber-300">&amp;</span>
+                  <span class="h-px w-16 sm:w-28 bg-gradient-to-l from-transparent to-amber-300/60"></span>
+                </div>
+                <h2 class="font-script text-6xl sm:text-8xl md:text-[6rem] leading-[1.2] px-6 py-1 gold-gradient-text">
+                  Md. Abdullah
+                </h2>
+              </div>
+
+              <!-- Date & Venue Glass Pills -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-2xl mx-auto mt-7 mb-7">
+                <div class="glass-pill rounded-2xl px-5 py-3.5 flex items-center justify-center sm:justify-start gap-3 text-left">
+                  <div class="w-10 h-10 rounded-xl bg-amber-400/15 border border-amber-300/30 flex items-center justify-center shrink-0">
+                    <i data-lucide="calendar-heart" class="w-5 h-5 text-amber-300"></i>
+                  </div>
+                  <div>
+                    <p class="text-[11px] uppercase tracking-widest opacity-70">Wedding Date</p>
+                    <p class="font-serif-luxury text-base sm:text-lg font-semibold whitespace-nowrap">Friday, 19th March 2027</p>
+                  </div>
+                </div>
+
+                <div class="glass-pill rounded-2xl px-5 py-3.5 flex items-center justify-center sm:justify-start gap-3 text-left">
+                  <div class="w-10 h-10 rounded-xl bg-amber-400/15 border border-amber-300/30 flex items-center justify-center shrink-0">
+                    <i data-lucide="map-pin" class="w-5 h-5 text-amber-300"></i>
+                  </div>
+                  <div>
+                    <p class="text-[11px] uppercase tracking-widest opacity-70">Venue</p>
+                    <p class="font-serif-luxury text-base sm:text-lg font-semibold whitespace-nowrap">Namajghor, Bogura</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hero Action Buttons -->
+              <div class="flex flex-wrap items-center justify-center gap-3">
+                <a href="#rsvp" class="btn-gold rounded-full px-6 py-3 text-sm font-semibold flex items-center gap-2">
+                  <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                  <span>Confirm Attendance</span>
+                </a>
+                <button id="saveDateBtn" type="button" class="btn-glass rounded-full px-5 py-3 text-sm font-medium flex items-center gap-2">
+                  <i data-lucide="calendar-plus" class="w-4 h-4 text-amber-300"></i>
+                  <span>Save the Date</span>
+                </button>
+                <button id="shareInviteBtn" type="button" class="btn-glass rounded-full px-5 py-3 text-sm font-medium flex items-center gap-2">
+                  <i data-lucide="share-2" class="w-4 h-4 text-amber-300"></i>
+                  <span>Copy Invite</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE COUNTDOWN SECTION -->
+    <section id="countdown" class="max-w-4xl mx-auto py-8 sm:py-12 reveal">
+      <div class="glass-panel rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden">
+        <p class="text-xs uppercase tracking-[0.28em] opacity-75 mb-2">Counting Every Blessed Moment</p>
+        <h3 class="font-serif-luxury text-3xl sm:text-4xl font-semibold gold-gradient-text mb-7">
+          Until the Nikah Day
+        </h3>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 max-w-2xl mx-auto">
+          <div class="glass-pill rounded-2xl p-4 sm:p-5">
+            <div id="cdDays" class="font-serif-luxury text-4xl sm:text-5xl font-bold gold-gradient-text">000</div>
+            <div class="text-xs uppercase tracking-[0.2em] opacity-75 mt-1">Days</div>
+          </div>
+          <div class="glass-pill rounded-2xl p-4 sm:p-5">
+            <div id="cdHours" class="font-serif-luxury text-4xl sm:text-5xl font-bold gold-gradient-text">00</div>
+            <div class="text-xs uppercase tracking-[0.2em] opacity-75 mt-1">Hours</div>
+          </div>
+          <div class="glass-pill rounded-2xl p-4 sm:p-5">
+            <div id="cdMinutes" class="font-serif-luxury text-4xl sm:text-5xl font-bold gold-gradient-text">00</div>
+            <div class="text-xs uppercase tracking-[0.2em] opacity-75 mt-1">Minutes</div>
+          </div>
+          <div class="glass-pill rounded-2xl p-4 sm:p-5">
+            <div id="cdSeconds" class="font-serif-luxury text-4xl sm:text-5xl font-bold gold-gradient-text">00</div>
+            <div class="text-xs uppercase tracking-[0.2em] opacity-75 mt-1">Seconds</div>
+          </div>
+        </div>
+
+        <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <button id="sendBlessingBtn" type="button" class="btn-glass rounded-full px-6 py-2.5 text-sm font-medium flex items-center gap-2">
+            <i data-lucide="sparkles" class="w-4 h-4 text-amber-300"></i>
+            <span>Tap to Send Barakah &amp; Du'a</span>
+          </button>
+          <span class="text-xs sm:text-sm opacity-80">
+            <strong id="blessingCount" class="text-amber-300 font-semibold">142</strong> blessings sent to Saifa &amp; Abdullah
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ISLAMIC LAYER: FI DUNYA WAL AKHIRAH -->
+    <section id="fi-dunya" class="max-w-4xl mx-auto py-8 sm:py-12 reveal">
+      <div class="text-center mb-8">
+        <p class="text-xs uppercase tracking-[0.28em] opacity-75 mb-2">Sacred Reflections</p>
+        <h3 class="font-serif-luxury text-3xl sm:text-5xl font-semibold gold-gradient-text">
+          Fi Dunya Wal Akhirah
+        </h3>
+        <p class="text-sm sm:text-base opacity-80 max-w-xl mx-auto mt-2">
+          A covenant built upon tranquility, mercy, and devotion — praying to walk hand in hand in this life and reunite in Jannah.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <button type="button" data-reflection="0" class="reflection-card glass-panel rounded-3xl p-6 text-left transition-all duration-300 hover:-translate-y-1 border border-amber-300/40">
+          <div class="w-10 h-10 rounded-xl bg-amber-400/15 border border-amber-300/30 flex items-center justify-center mb-4">
+            <i data-lucide="moon-star" class="w-5 h-5 text-amber-300"></i>
+          </div>
+          <p class="font-arabic text-xl gold-gradient-text mb-1" dir="rtl" lang="ar">فِي الدُّنْيَا وَالْآخِرَةِ</p>
+          <h4 class="font-serif-luxury text-2xl font-semibold mb-1.5">Fi Dunya Wal Akhirah</h4>
+          <p class="text-xs sm:text-sm opacity-80 leading-relaxed">
+            Companionship that transcends time — nurturing faith, kindness, and peace in this world and forever in the Hereafter.
+          </p>
+        </button>
+
+        <button type="button" data-reflection="1" class="reflection-card glass-panel rounded-3xl p-6 text-left transition-all duration-300 hover:-translate-y-1">
+          <div class="w-10 h-10 rounded-xl bg-amber-400/15 border border-amber-300/30 flex items-center justify-center mb-4">
+            <i data-lucide="book-open" class="w-5 h-5 text-amber-300"></i>
+          </div>
+          <p class="font-arabic text-xl gold-gradient-text mb-1" dir="rtl" lang="ar">مَوَدَّةً وَرَحْمَةً</p>
+          <h4 class="font-serif-luxury text-2xl font-semibold mb-1.5">Mawaddah &amp; Rahmah</h4>
+          <p class="text-xs sm:text-sm opacity-80 leading-relaxed">
+            Surah Ar-Rum (30:21): He placed between you affection and mercy — signs for those who reflect.
+          </p>
+        </button>
+
+        <button type="button" data-reflection="2" class="reflection-card glass-panel rounded-3xl p-6 text-left transition-all duration-300 hover:-translate-y-1">
+          <div class="w-10 h-10 rounded-xl bg-amber-400/15 border border-amber-300/30 flex items-center justify-center mb-4">
+            <i data-lucide="heart" class="w-5 h-5 text-amber-300"></i>
+          </div>
+          <p class="font-arabic text-xl gold-gradient-text mb-1" dir="rtl" lang="ar">بَارَكَ اللَّهُ لَكُمَا</p>
+          <h4 class="font-serif-luxury text-2xl font-semibold mb-1.5">Prophetic Nikah Du'a</h4>
+          <p class="text-xs sm:text-sm opacity-80 leading-relaxed">
+            May Allah bless you both, shower His blessings upon you, and unite you together in goodness.
+          </p>
+        </button>
+      </div>
+
+      <!-- Featured Illuminated Verse Box -->
+      <div id="reflectionSpotlight" class="glass-panel-strong rounded-3xl p-6 sm:p-8 mt-5 text-center border border-amber-300/30">
+        <p id="spotArabic" class="font-arabic text-2xl sm:text-3xl gold-gradient-text leading-loose mb-2" dir="rtl" lang="ar">
+          رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ
+        </p>
+        <p id="spotTranslit" class="font-serif-luxury italic text-base sm:text-lg opacity-90 mb-2">
+          "Rabbana hab lana min azwajina wa dhurriyyatina qurrata a'yun..."
+        </p>
+        <p id="spotMeaning" class="text-xs sm:text-sm opacity-75 max-w-2xl mx-auto">
+          "Our Lord, grant us from among our spouses and offspring comfort to our eyes, and make us a righteous example — Fi Dunya Wal Akhirah." (Surah Al-Furqan 25:74)
+        </p>
+      </div>
+    </section>
+
+    <!-- VENUE & CELEBRATION DETAILS -->
+    <section id="venue" class="max-w-4xl mx-auto py-8 sm:py-12 reveal">
+      <div class="glass-panel rounded-3xl p-6 sm:p-10">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8">
+          <div>
+            <p class="text-xs uppercase tracking-[0.28em] opacity-75 mb-1">Gathering &amp; Hospitality</p>
+            <h3 class="font-serif-luxury text-3xl sm:text-4xl font-semibold gold-gradient-text">
+              Sukra Community Center
+            </h3>
+            <p class="text-xs sm:text-sm opacity-80 mt-0.5">Namajghor, Bogura, Bangladesh</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button id="copyVenueBtn" type="button" class="btn-glass rounded-full px-4 py-2 text-xs sm:text-sm font-medium flex items-center gap-1.5">
+              <i data-lucide="copy" class="w-4 h-4 text-amber-300"></i>
+              <span>Copy Address</span>
+            </button>
+            <a href="https://www.google.com/maps/search/?api=1&query=Sukra+Community+Center+Bogura+Bangladesh" target="_blank" rel="noopener noreferrer" class="btn-gold rounded-full px-4 py-2 text-xs sm:text-sm font-semibold flex items-center gap-1.5">
+              <i data-lucide="navigation" class="w-4 h-4"></i>
+              <span>Open in Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="glass-pill rounded-2xl p-5">
+            <div class="flex items-center gap-2.5 mb-2">
+              <i data-lucide="scroll-text" class="w-5 h-5 text-amber-300"></i>
+              <h4 class="font-serif-luxury text-xl font-semibold">Nikah &amp; Khutbah</h4>
+            </div>
+            <p class="text-xs sm:text-sm opacity-80 leading-relaxed">
+              Solemnization of the sacred Nikah between Saifa Samia &amp; Md. Abdullah with Quran recitation and Khutbah.
+            </p>
+          </div>
+
+          <div class="glass-pill rounded-2xl p-5">
+            <div class="flex items-center gap-2.5 mb-2">
+              <i data-lucide="sparkles" class="w-5 h-5 text-amber-300"></i>
+              <h4 class="font-serif-luxury text-xl font-semibold">Du'a &amp; Munajat</h4>
+            </div>
+            <p class="text-xs sm:text-sm opacity-80 leading-relaxed">
+              Collective prayers seeking Barakah, harmony, and togetherness Fi Dunya Wal Akhirah for the couple.
+            </p>
+          </div>
+
+          <div class="glass-pill rounded-2xl p-5">
+            <div class="flex items-center gap-2.5 mb-2">
+              <i data-lucide="utensils" class="w-5 h-5 text-amber-300"></i>
+              <h4 class="font-serif-luxury text-xl font-semibold">Wedding Feast</h4>
+            </div>
+            <p class="text-xs sm:text-sm opacity-80 leading-relaxed">
+              Warm hospitality and festive dining with family, elders, and dear friends at Namajghor, Bogura.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP & DU'A GUESTBOOK -->
+    <section id="rsvp" class="max-w-4xl mx-auto py-8 sm:py-12 reveal">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- RSVP Form -->
+        <div class="lg:col-span-5 glass-panel rounded-3xl p-6 sm:p-8">
+          <p class="text-xs uppercase tracking-[0.26em] opacity-75 mb-1">Be Part of Our Joy</p>
+          <h3 class="font-serif-luxury text-3xl font-semibold gold-gradient-text mb-5">
+            RSVP &amp; Leave a Du'a
+          </h3>
+
+          <form id="rsvpForm" class="space-y-4">
+            <div>
+              <label for="guestName" class="block text-xs uppercase tracking-wider opacity-80 mb-1.5">Your Name</label>
+              <input id="guestName" type="text" required placeholder="e.g., Md. Abdullah" class="glass-input w-full rounded-xl px-4 py-2.5 text-sm" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label for="guestStatus" class="block text-xs uppercase tracking-wider opacity-80 mb-1.5">Attendance</label>
+                <select id="guestStatus" class="glass-input w-full rounded-xl px-3 py-2.5 text-sm">
+                  <option value="attending" class="text-slate-900">Joyfully Attending</option>
+                  <option value="afar" class="text-slate-900">Du'as from Afar</option>
+                </select>
+              </div>
+              <div>
+                <label for="guestCount" class="block text-xs uppercase tracking-wider opacity-80 mb-1.5">Guests</label>
+                <select id="guestCount" class="glass-input w-full rounded-xl px-3 py-2.5 text-sm">
+                  <option value="1" class="text-slate-900">1 Guest</option>
+                  <option value="2" class="text-slate-900">2 Guests</option>
+                  <option value="3" class="text-slate-900">3 Guests</option>
+                  <option value="4" class="text-slate-900">4+ Family</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="guestWish" class="block text-xs uppercase tracking-wider opacity-80 mb-1.5">Your Du'a or Wish</label>
+              <textarea id="guestWish" rows="3" required placeholder="Barakallahu lakuma! Wishing you both a lifetime of peace and Barakah..." class="glass-input w-full rounded-xl px-4 py-2.5 text-sm resize-none"></textarea>
+            </div>
+
+            <button type="submit" class="btn-gold w-full rounded-xl py-3 text-sm font-semibold flex items-center justify-center gap-2">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>Send RSVP &amp; Blessing</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Du'a & Wishes Wall -->
+        <div class="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-8 flex flex-col">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+            <div>
+              <p class="text-xs uppercase tracking-[0.26em] opacity-75">Wall of Prayers</p>
+              <h3 class="font-serif-luxury text-3xl font-semibold gold-gradient-text">
+                Warm Du'as &amp; Wishes
+              </h3>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5 text-xs">
+              <button type="button" data-filter="all" class="tab-btn active btn-glass rounded-full px-3 py-1.5">All (<span id="countAll">0</span>)</button>
+              <button type="button" data-filter="attending" class="tab-btn btn-glass rounded-full px-3 py-1.5">Attending (<span id="countAttending">0</span>)</button>
+              <button type="button" data-filter="afar" class="tab-btn btn-glass rounded-full px-3 py-1.5">From Afar</button>
+              <button id="refreshWishesBtn" type="button" title="Refresh from Google Sheets" class="btn-glass rounded-full p-1.5" aria-label="Refresh wishes">
+                <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-amber-300"></i>
+              </button>
+            </div>
+          </div>
+
+          <div id="wishesList" class="space-y-3 max-h-[340px] overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="max-w-4xl mx-auto pt-8 text-center">
+      <div class="glass-pill rounded-3xl px-6 py-6">
+        <p class="font-serif-luxury italic text-2xl gold-gradient-text mb-1">
+          Saifa Samia &amp; Md. Abdullah
+        </p>
+        <p class="text-xs sm:text-sm opacity-75">
+          19th March 2027 &bull; Namajghor, Bogura &bull; Fi Dunya Wal Akhirah
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div class="glass-panel-strong rounded-2xl px-4 py-3 text-sm flex items-center gap-2.5 border border-amber-300/40">
+      <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-300 shrink-0"></i>
+      <span id="toastText">Saved!</span>
+    </div>
   </div>
 
   <script>
-    // Floating hearts background
-    function createHeart() {
-      const heart = document.createElement("div");
-      heart.classList.add("heart-float");
-      heart.innerHTML = "♡";
-      
-      // Random position, size, speed, delay
-      const size = Math.random() * 30 + 16;
-      heart.style.fontSize = size + "px";
-      heart.style.left = Math.random() * 100 + "vw";
-      heart.style.animationDuration = Math.random() * 8 + 10 + "s";
-      heart.style.animationDelay = Math.random() * 5 + "s";
-      heart.style.opacity = Math.random() * 0.5 + 0.4;
-      
-      document.getElementById("hearts").appendChild(heart);
-      
-      // Remove after animation
-      setTimeout(() => {
-        heart.remove();
-      }, 15000);
-    }
-    
-    // Create hearts continuously
-    setInterval(createHeart, 400);
-    
-    // Bonus: one big heart at start
-    setTimeout(createHeart, 800);
-  </script>
+    (function () {
+      // Initialize icons
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
 
+      // Toast helper
+      let toastTimer = null;
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        const toastText = document.getElementById('toastText');
+        if (!toast || !toastText) return;
+        toastText.textContent = msg;
+        toast.classList.remove('opacity-0', 'translate-y-3');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('opacity-100', 'translate-y-0');
+          toast.classList.add('opacity-0', 'translate-y-3');
+        }, 3200);
+      }
+
+      // Clipboard helper with sandbox-safe fallback
+      function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            showToast(successMsg);
+          }).catch(() => {
+            fallbackCopy(text, successMsg);
+          });
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (e) {
+          showToast('Could not copy automatically.');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+      }
+
+      // Theme switcher (Emerald -> Sapphire -> Pearl)
+      const themes = [
+        { id: 'emerald', label: 'Emerald' },
+        { id: 'sapphire', label: 'Sapphire' },
+        { id: 'pearl', label: 'Ivory Pearl' }
+      ];
+      let themeIdx = 0;
+      const themeToggleBtn = document.getElementById('themeToggleBtn');
+      const themeLabel = document.getElementById('themeLabel');
+
+      if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', () => {
+          themeIdx = (themeIdx + 1) % themes.length;
+          const next = themes[themeIdx];
+          document.body.setAttribute('data-theme', next.id);
+          if (themeLabel) themeLabel.textContent = next.label;
+          showToast('Theme switched to ' + next.label);
+        });
+      }
+
+      // Motion toggle
+      let motionEnabled = true;
+      const motionToggleBtn = document.getElementById('motionToggleBtn');
+      if (motionToggleBtn) {
+        motionToggleBtn.addEventListener('click', () => {
+          motionEnabled = !motionEnabled;
+          document.body.classList.toggle('no-motion', !motionEnabled);
+          showToast(motionEnabled ? 'Ambient animations enabled' : 'Ambient animations paused');
+        });
+      }
+
+      // Subtle 3D tilt on hero card (desktop)
+      const heroCard = document.getElementById('heroCard');
+      if (heroCard) {
+        heroCard.addEventListener('mousemove', (e) => {
+          if (!motionEnabled || window.innerWidth < 768) return;
+          const rect = heroCard.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          heroCard.style.transform = `perspective(1200px) rotateX(${(-y * 3).toFixed(2)}deg) rotateY(${(x * 3).toFixed(2)}deg)`;
+        });
+        heroCard.addEventListener('mouseleave', () => {
+          heroCard.style.transform = '';
+        });
+      }
+
+      // Golden floating particles canvas
+      const canvas = document.getElementById('particlesCanvas');
+      const ctx = canvas ? canvas.getContext('2d') : null;
+      let particles = [];
+      let animFrameId = null;
+
+      function resizeCanvas() {
+        if (!canvas) return;
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        const count = Math.min(48, Math.max(20, Math.floor(window.innerWidth / 28)));
+        particles = Array.from({ length: count }, () => ({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 2 + 0.8,
+          vx: (Math.random() - 0.5) * 0.25,
+          vy: -Math.random() * 0.35 - 0.12,
+          alpha: Math.random() * 0.55 + 0.15,
+          phase: Math.random() * Math.PI * 2
+        }));
+      }
+
+      function renderParticles() {
+        if (!ctx || !canvas) return;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        if (motionEnabled) {
+          const isPearl = document.body.getAttribute('data-theme') === 'pearl';
+          particles.forEach((p) => {
+            p.x += p.vx;
+            p.y += p.vy;
+            p.phase += 0.02;
+            if (p.y < -10) {
+              p.y = canvas.height + 10;
+              p.x = Math.random() * canvas.width;
+            }
+            if (p.x < -10) p.x = canvas.width + 10;
+            if (p.x > canvas.width + 10) p.x = -10;
+            const twinkle = p.alpha * (0.65 + 0.35 * Math.sin(p.phase));
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = isPearl
+              ? `rgba(166, 124, 46, ${twinkle.toFixed(3)})`
+              : `rgba(247, 228, 178, ${twinkle.toFixed(3)})`;
+            ctx.fill();
+          });
+        }
+        animFrameId = requestAnimationFrame(renderParticles);
+      }
+
+      if (canvas) {
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+        if (animFrameId) cancelAnimationFrame(animFrameId);
+        renderParticles();
+      }
+
+      // Scroll reveal observer
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach((el) => io.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('visible'));
+      }
+
+      // Live Countdown to 19th March 2027 (Bangladesh Standard Time UTC+6)
+      const targetTime = new Date('2027-03-19T12:00:00+06:00').getTime();
+      const cdDays = document.getElementById('cdDays');
+      const cdHours = document.getElementById('cdHours');
+      const cdMinutes = document.getElementById('cdMinutes');
+      const cdSeconds = document.getElementById('cdSeconds');
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = Math.max(0, targetTime - now);
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        if (cdDays) cdDays.textContent = String(days).padStart(2, '0');
+        if (cdHours) cdHours.textContent = String(hours).padStart(2, '0');
+        if (cdMinutes) cdMinutes.textContent = String(mins).padStart(2, '0');
+        if (cdSeconds) cdSeconds.textContent = String(secs).padStart(2, '0');
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // Save the Date (.ics download)
+      const saveDateBtn = document.getElementById('saveDateBtn');
+      if (saveDateBtn) {
+        saveDateBtn.addEventListener('click', () => {
+          const ics = [
+            'BEGIN:VCALENDAR',
+            'VERSION:2.0',
+            'PRODID:-//SaifaSamiaAndMdAbdullah//Wedding//EN',
+            'BEGIN:VEVENT',
+            'DTSTART:20270319T060000Z',
+            'DTEND:20270319T150000Z',
+            'SUMMARY:Wedding of Saifa Samia & Md. Abdullah (Fi Dunya Wal Akhirah)',
+            'LOCATION:Sukra Community Center, Namajghor, Bogura, Bangladesh',
+            'DESCRIPTION:Bismillahir Rahmanir Rahim. Cordially inviting you to celebrate the wedding of Saifa Samia & Md. Abdullah — Fi Dunya Wal Akhirah.',
+            'END:VEVENT',
+            'END:VCALENDAR'
+          ].join('\r\n');
+          const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'Saifa-Samia-Md-Abdullah-Wedding.ics';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          showToast('Calendar invite downloaded!');
+        });
+      }
+
+      // Share / Copy Invite
+      const shareInviteBtn = document.getElementById('shareInviteBtn');
+      if (shareInviteBtn) {
+        shareInviteBtn.addEventListener('click', () => {
+          const text = [
+            'Bismillahir Rahmanir Rahim',
+            'Wedding Invitation — Fi Dunya Wal Akhirah',
+            'Saifa Samia & Md. Abdullah',
+            'Date: Friday, 19th March 2027',
+            'Venue: Namajghor, Bogura'
+          ].join('\n');
+          copyText(text, 'Wedding invitation copied to clipboard!');
+        });
+      }
+
+      // Copy Venue Address
+      const copyVenueBtn = document.getElementById('copyVenueBtn');
+      if (copyVenueBtn) {
+        copyVenueBtn.addEventListener('click', () => {
+          copyText('Sukra Community Center, Namajghor, Bogura, Bangladesh', 'Venue address copied!');
+        });
+      }
+
+      // Send Blessings button + gold confetti
+      let blessings = 142;
+      try {
+        const savedBlessings = localStorage.getItem('saifa_abdullah_blessings');
+        if (savedBlessings && !isNaN(Number(savedBlessings))) {
+          blessings = Number(savedBlessings);
+        }
+      } catch (e) {}
+      const blessingCountEl = document.getElementById('blessingCount');
+      if (blessingCountEl) blessingCountEl.textContent = String(blessings);
+
+      function fireGoldConfetti() {
+        if (window.confetti && motionEnabled) {
+          window.confetti({
+            particleCount: 45,
+            spread: 65,
+            origin: { y: 0.7 },
+            colors: ['#f7e4b2', '#d8af57', '#10b981', '#ffffff']
+          });
+        }
+      }
+
+      const sendBlessingBtn = document.getElementById('sendBlessingBtn');
+      if (sendBlessingBtn) {
+        sendBlessingBtn.addEventListener('click', () => {
+          blessings += 1;
+          if (blessingCountEl) blessingCountEl.textContent = String(blessings);
+          try { localStorage.setItem('saifa_abdullah_blessings', String(blessings)); } catch (e) {}
+          fireGoldConfetti();
+          showToast('JazakAllahu Khayran for your Du\'a!');
+        });
+      }
+
+      // Islamic Reflections interactive spotlight
+      const reflections = [
+        {
+          arabic: 'رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ',
+          translit: '"Rabbana hab lana min azwajina wa dhurriyyatina qurrata a\'yun..."',
+          meaning: '"Our Lord, grant us from among our spouses and offspring comfort to our eyes, and make us a righteous example — Fi Dunya Wal Akhirah." (Surah Al-Furqan 25:74)'
+        },
+        {
+          arabic: 'وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً',
+          translit: '"Wa ja\'ala baynakum mawaddatan wa rahmah."',
+          meaning: '"And among His signs is that He created for you mates from among yourselves that you may find tranquility in them, and He placed between you affection and mercy." (Surah Ar-Rum 30:21)'
+        },
+        {
+          arabic: 'بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ',
+          translit: '"Barakallahu laka, wa baraka \'alayka, wa jama\'a baynakuma fi khayr."',
+          meaning: '"May Allah bless you, and shower His blessings upon you, and join you together in goodness." (Sunan Abi Dawud)'
+        }
+      ];
+
+      const reflectionCards = document.querySelectorAll('.reflection-card');
+      const spotArabic = document.getElementById('spotArabic');
+      const spotTranslit = document.getElementById('spotTranslit');
+      const spotMeaning = document.getElementById('spotMeaning');
+
+      reflectionCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          const idx = Number(card.getAttribute('data-reflection')) || 0;
+          const item = reflections[idx];
+          if (!item) return;
+          reflectionCards.forEach((c) => c.classList.remove('border-amber-300/40', 'ring-1', 'ring-amber-300/40'));
+          card.classList.add('border-amber-300/40', 'ring-1', 'ring-amber-300/40');
+          if (spotArabic) spotArabic.textContent = item.arabic;
+          if (spotTranslit) spotTranslit.textContent = item.translit;
+          if (spotMeaning) spotMeaning.textContent = item.meaning;
+        });
+      });
+
+      // RSVP & Wishes Wall
+      const defaultWishes = [];
+
+      // Paste your deployed Google Apps Script Web App URL here before uploading to your domain:
+      const GOOGLE_SHEETS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyhC33US7jO52M1KdBIhaTUoZiKmB54-aO38-JEkykjFThXSN9F1AmuDlCqyR67YIjD/exec';
+
+      let activeSheetUrl = GOOGLE_SHEETS_WEB_APP_URL.trim();
+      try {
+        const savedUrl = localStorage.getItem('saifa_abdullah_sheet_url');
+        if (!activeSheetUrl && savedUrl) activeSheetUrl = savedUrl.trim();
+      } catch (e) {}
+
+      let wishes = [];
+      try {
+        const stored = localStorage.getItem('saifa_abdullah_wishes');
+        if (stored) {
+          const parsed = JSON.parse(stored);
+          if (Array.isArray(parsed)) {
+            wishes = parsed.filter((w) => w && !['w1', 'w2', 'w3'].includes(w.id));
+          }
+        }
+      } catch (e) {}
+
+      async function syncFromGoogleSheet() {
+        if (!activeSheetUrl) return;
+        try {
+          let isNewSession = true;
+          try {
+            if (sessionStorage.getItem('saifa_abdullah_visited_sheet')) {
+              isNewSession = false;
+            }
+          } catch (e) {}
+
+          const sep = activeSheetUrl.includes('?') ? '&' : '?';
+          const cacheBust = '_t=' + Date.now();
+          const url = isNewSession
+            ? activeSheetUrl + sep + 'action=visit&' + cacheBust
+            : activeSheetUrl + sep + cacheBust;
+
+          const res = await fetch(url, { method: 'GET', redirect: 'follow', cache: 'no-store' });
+          if (!res.ok) return;
+          const text = await res.text();
+          let json = null;
+          try {
+            json = JSON.parse(text);
+          } catch (parseErr) {
+            return;
+          }
+          const rawList = Array.isArray(json)
+            ? json
+            : (json && (Array.isArray(json.wishes) ? json.wishes : (Array.isArray(json.data) ? json.data : null)));
+          if (rawList) {
+            wishes = rawList.map((item, idx) => {
+              const rawStatus = String(item.status || item.Status || 'attending').toLowerCase();
+              return {
+                id: item.id || ('gs_' + idx),
+                name: String(item.name || item.Name || 'Guest').trim(),
+                status: rawStatus.includes('afar') ? 'afar' : 'attending',
+                guests: Number(item.guests || item.Guests) || 1,
+                wish: String(item.wish || item.Wish || '').trim()
+              };
+            }).filter((item) => item.name);
+            try { localStorage.setItem('saifa_abdullah_wishes', JSON.stringify(wishes)); } catch (e) {}
+            renderWishes();
+            if (isNewSession) {
+              try { sessionStorage.setItem('saifa_abdullah_visited_sheet', '1'); } catch (e) {}
+            }
+          }
+        } catch (err) {}
+      }
+
+      let activeFilter = 'all';
+      const wishesList = document.getElementById('wishesList');
+      const countAll = document.getElementById('countAll');
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      const countAttending = document.getElementById('countAttending');
+
+      function renderWishes() {
+        if (!wishesList) return;
+        if (countAll) countAll.textContent = String(wishes.length);
+        if (countAttending) {
+          const attCount = wishes.filter((w) => w.status === 'attending').length;
+          countAttending.textContent = String(attCount);
+        }
+        const filtered = activeFilter === 'all'
+          ? wishes
+          : wishes.filter((w) => w.status === activeFilter);
+
+        if (filtered.length === 0) {
+          wishesList.innerHTML = '<p class="text-sm opacity-70 text-center py-10">No Du\'as yet. Be the first to leave a blessing for Saifa &amp; Abdullah!</p>';
+          return;
+        }
+
+        wishesList.innerHTML = filtered.map((w) => {
+          const badge = w.status === 'attending'
+            ? `<span class="text-[11px] px-2.5 py-0.5 rounded-full bg-emerald-400/15 border border-emerald-300/30 text-emerald-200">Attending &bull; ${escapeHtml(w.guests)}</span>`
+            : `<span class="text-[11px] px-2.5 py-0.5 rounded-full bg-amber-400/15 border border-amber-300/30 text-amber-200">Du'as from Afar</span>`;
+          return `
+            <div class="glass-pill rounded-2xl p-4">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <span class="font-serif-luxury text-lg font-semibold">${escapeHtml(w.name)}</span>
+                ${badge}
+              </div>
+              <p class="text-xs sm:text-sm opacity-85 leading-relaxed">"${escapeHtml(w.wish)}"</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      renderWishes();
+
+      document.querySelectorAll('.tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderWishes();
+        });
+      });
+
+      const rsvpForm = document.getElementById('rsvpForm');
+      if (rsvpForm) {
+        rsvpForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const nameInput = document.getElementById('guestName');
+          const statusInput = document.getElementById('guestStatus');
+          const countInput = document.getElementById('guestCount');
+          const wishInput = document.getElementById('guestWish');
+
+          const name = nameInput ? nameInput.value.trim() : '';
+          const wish = wishInput ? wishInput.value.trim() : '';
+          if (!name || !wish) return;
+
+          const entry = {
+            id: 'w_' + Date.now(),
+            name,
+            status: statusInput ? statusInput.value : 'attending',
+            guests: countInput ? Number(countInput.value) || 1 : 1,
+            wish
+          };
+
+          wishes.unshift(entry);
+          try { localStorage.setItem('saifa_abdullah_wishes', JSON.stringify(wishes)); } catch (err) {}
+          rsvpForm.reset();
+          activeFilter = 'all';
+          document.querySelectorAll('.tab-btn').forEach((b) => {
+            b.classList.toggle('active', b.getAttribute('data-filter') === 'all');
+          });
+          renderWishes();
+          fireGoldConfetti();
+
+          if (activeSheetUrl) {
+            fetch(activeSheetUrl, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify(entry)
+            }).then(() => {
+              showToast('Thank you, ' + name + '! Saved to Google Sheets.');
+              setTimeout(() => { syncFromGoogleSheet(); }, 1800);
+            }).catch(() => {
+              showToast('Saved locally. Could not reach Google Sheet.');
+            });
+          } else {
+            showToast('Thank you, ' + name + '! Your RSVP & Du\'a have been added.');
+          }
+        });
+      }
+
+      const refreshWishesBtn = document.getElementById('refreshWishesBtn');
+      if (refreshWishesBtn) {
+        refreshWishesBtn.addEventListener('click', () => {
+          syncFromGoogleSheet();
+          showToast('Refreshing RSVPs from Google Sheets...');
+        });
+      }
+
+      syncFromGoogleSheet();
+    })();
+  </script>
 </body>
 </html>
